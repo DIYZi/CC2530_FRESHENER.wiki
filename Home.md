@@ -20,7 +20,7 @@
 <br><br>
 </div>
 
-Я сделал свою плату на модуле с чипом CC2530 — чтобы дозатор стал полноценным Zigbee-устройством: распыление активируется из систем умного дома, а питание осталось штатным от 2хАА батареек в батарейном отсеке диспенсера.
+Я сделал свою плату с чипом CC2530 — чтобы диспенсер стал полноценным Zigbee-устройством: распыление активируется из систем умного дома, а питание осталось штатным от 2хАА батареек в батарейном отсеке диспенсера.
 
 ## А что же у нас внутри?
 
@@ -66,7 +66,7 @@
 
 ## PREMIUM Прошивка для диспенсера, как собрать ее
 
-Прошивка для данного датчика собрана в конфигураторе [***PTVO***](https://ptvo.info/zigbee-configurable-firmware-features/), а актуальный релиз программы PTVO тут [***Latest download***](https://ptvo.info/download/ptvo-firmware-latest.zip)
+Прошивка для диспенсера собрана в конфигураторе [***PTVO***](https://ptvo.info/zigbee-configurable-firmware-features/), а актуальный релиз программы PTVO тут [***Latest download***](https://ptvo.info/download/ptvo-firmware-latest.zip)
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=GitHub&logoColor=black&labelColor=white)](https://github.com/DIYZi/CC2530_FRESHENER/tree/main/files) <sup>**- здесь можно скачать пример готовой прошивки — PTVO_CC2530_FRESHENER_example.hex**</sup>
 
