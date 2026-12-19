@@ -121,7 +121,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=GitHub&logoColor=black&labelColor=white)](https://github.com/DIYZi/CC2530_FRESHENER/tree/main/files) <sup>**- Gerber/BOM/Schematic/Firmware для всех кто желает самостоятельно изготовить это устройство**</sup>
 
-[![EasyEDA](https://img.shields.io/badge/EasyEDA-white?logo=EasyEDA&logoColor=white&labelColor=1765F6)](https://oshwlab.com/novgorod73/rfs_cc2652_co2) <sup>**- полный открытый проект на EasyEDA**</sup>
+[![EasyEDA](https://img.shields.io/badge/EasyEDA-white?logo=EasyEDA&logoColor=white&labelColor=1765F6)](https://oshwlab.com/novgorod73/project_ahcmgjdy) <sup>**- полный открытый проект на EasyEDA**</sup>
 
 ## Где можно обсудить и купить Zigbee DIY устройства
 
