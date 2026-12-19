@@ -11,6 +11,8 @@
 
 [![Taobao](https://img.shields.io/badge/Taobao-FF5000?logo=taobao&logoColor=FF5000&labelColor=white&color=FF5000)](https://item.taobao.com/item.htm?abbucket=9&id=657127226861&skuId=4736666840314) <sup>**- machine spray air freshener toilet**</sup>
 
+[![Taobao](https://img.shields.io/badge/Taobao-FF5000?logo=taobao&logoColor=FF5000&labelColor=white&color=FF5000)](https://item.taobao.com/item.htm?abbucket=9&id=1109476868529&skuId=6169415001368) <sup>**- machine spray air freshener toilet (второй вариант)**</sup>
+
 [![Ozon](https://img.shields.io/badge/Ozon-005BFF?logo=ozon&logoColor=005BFF&labelColor=white&color=005BFF)](https://www.ozon.ru/product/avtomaticheskiy-dispenser-dlya-osvezhitelya-vozduha-belyy-3492801590/) <sup>**- Автоматический диспенсер для освежителя воздуха**</sup>
 
 <div align="center">
